@@ -83,6 +83,55 @@ Sprite class, used for drawing, or blitting, surfaces or images to the scene
 * .components - A list of the component classes
 * .layer - The draw layer of the object
 * .id - The objects id
+## Audio
+### AudioPlayer
+The basic audio player from UniPygame
+#### Parameters:
+* clip - Path to the audio file
+* volume - A float, sets the volume of the clip
+* channel - The channel to be played on, if two clips have the same channel, they cannot be played at the same time
+#### Functions:
+* .get_clip() - Returns the path to the clip
+* .get_volume() - Returns the volume
+* .get_channel() - Returns the channel
+* .get_playing() - Returns true if the player is playing, false if not
+* .play() - Playes the clip
+* .pause() - Pauses the clip
+* .resume() - Unpauses the clip
+* .stop() - Stops playing the clip
+* .toggle() - Toggles play or pause on the clip
+* .set_volume(new_volume) - Sets the volume to the volume specified
+#### Variables:
+* .clip - The path to the clip
+* .volume - The volume of the clip
+* .channel - The channel of the clip
+### JsonPlayer
+This player requires a json file in this format 
+```json
+{
+    "song-name" : "path/to/song"
+}
+```
+#### Parameters:
+* paths_jsonpath - The path to the json file in the specified format
+* volume - The volume of all songs
+#### Functions:
+* .get_clips() - Returns a list of paths
+* .get_players() - Returns a list of AudioPlayers
+* .playall() - Plays all tracks
+* .pauseall() - Pauses all tracks
+* .resumall() - Resumes all tracks
+* .stopall() - Stops all tracks
+* .toggleall() - Toggles all tracks
+* .setvolumeall(new_volume) - Sets all tracks volume to the volume specified
+* .play(clip) - Playes the clip specified
+* .pause(clip) - Pauses the clip specified
+* .resume(clip) - Unpauses the clip specified
+* .stop(clip) - Stops playing the clip specified
+* .toggle(clip) - Toggles play or pause on the clip specified
+* .set_volume(clip new_volume) - Sets the volume to the volume specified on the clip specified
+#### Variables:
+* .path - The path to the jsonfile
 
 ## Functions
 ### MultilineTextRenderer(font_object, text, color, background)
