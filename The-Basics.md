@@ -20,7 +20,7 @@ while scene.get_running():
 As you can see, there is a lot too unpack, however most of this will be explained later.
 The `scene.get_running()` returns a `True` if the program still should be active, otherwise the function will return `False`
 
-## Entities
+## Entities:
 Now youre probably wondering, how can you render objects to the scene?
 Well, you can add this to your code after you defined your scene:
 ```python
