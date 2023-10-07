@@ -29,4 +29,32 @@ The basic scene class, the base for the entire unipygame ecosystem
 * .frames_per_second - The amount of frames being rendered per second
 * .fps - The same as `Scene.frames_per_second`
 
+### Entity
+The basic Entity, it can only be a rect for now
+#### Parameters:
+* scene - The scene the object should be drawn too
+* color - The color of the rect
+* rect - The `pygame.Rect` object that is to be drawn
+* frame_function - A function, this one will be called every frame
+* awake_function - A function, this one will be called only once: on the `Scene.Awake()`
+* components - A list of UniPygame components
+* layer - The draw layer of the object
+#### Functions:
+* .GetComponent(component : class) - Get the class instance of the component with the type you specify in the component parameter
+* .HasComponent(component : class) - The same as the previus, however it just checks if the object has the component of the type specified
+* .toggle() - Toggles the object
+* .Instantiate(entity, at_position) - Returns a copy of the object specified, and puts it to the `at_position`
+* .Destroy(entity) - Destroys the entity specified
+#### Variables:
+* .scene - The scene the object is appended too
+* .rect - The objects rect
+* .color - The color of the object
+* .position - The position of the objecy
+* .enabled - Boolean, decides if the object is being rendered or not
+* .frame_function - The function thats being called every fram
+* .awake_function - The function that gets called in `Scene.Awake()`
+* .components - A list of the component classes
+* .layer - The draw layer of the object
+* .id - The objects id
+
 ## Functions
