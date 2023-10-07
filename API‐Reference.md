@@ -133,6 +133,37 @@ This player requires a json file in this format
 #### Variables:
 * .path - The path to the jsonfile
 
+## Input
+The UniPygame input system is a complex system, that makes detecting keypresses way easier than the pygame way of detecting keypresses.
+### Keys
+Key codes are used to detect keypresses, in UniPygame there is an enum for key codes
+If you want normal buttons like numbers or letters, you need to use `GetKeyCode(key)`, the key parameter just needs to be a char/string that contains the one letter you want to detect.
+For example, lets say you want to detect the player pressing the 'a' key, this is how that would look like
+```python
+if Input.GetKeyPressed(GetKeyCode("a")):
+    do_something()
+```
+This would have to be in a update function for either an entity, sprite or the scene.
+For special key codes like enter/return or numpad keys you have to use KeyCode
+#### Special key Codes
+The syntax is
+`KeyCode`
+* .Return - The key code for enter/return
+* .LeftShift - The left shift key
+* .RightShift - The right shift key
+* .Tab - The tab key
+* .CapsLock - Caps lock key
+* .Escape - The escape key
+* .NumpadPlus - Numpad plus key
+* .NumpadMinus - Numpad minus key
+* .NumpadMultiply - Numpad multiply key
+* .NumpadDivide - Numpad divide key
+* .Numpad0 thru .Numpad 9 - The numpad number keys
+* .ArrowUp - Up arrow key
+* .ArrowDown - Down arrow key
+* .ArrowLeft - Left arrow key
+* .ArrowRight - Right arrow key
+
 ## Functions
 ### MultilineTextRenderer(font_object, text, color, background)
 A funtion that returns a surface with the text rendered in multiple lines, split from the newline character
