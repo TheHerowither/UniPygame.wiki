@@ -57,4 +57,33 @@ The basic Entity, it can only be a rect for now
 * .layer - The draw layer of the object
 * .id - The objects id
 
+### Sprites
+Sprite class, used for drawing, or blitting, surfaces or images to the scene
+#### Parameters:
+* scene - The scene the object should be drawn too
+* image - The surface that will be drawn
+* frame_function - A function, this one will be called every frame
+* awake_function - A function, this one will be called only once: on the `Scene.Awake()`
+* components - A list of UniPygame components
+* layer - The draw layer of the object
+#### Functions:
+* .GetComponent(component : class) - Get the class instance of the component with the type you specify in the component parameter
+* .HasComponent(component : class) - The same as the previus, however it just checks if the object has the component of the type specified
+* .toggle() - Toggles the object
+* .Instantiate(entity, at_position) - Returns a copy of the object specified, and puts it to the `at_position`
+* .Destroy(entity) - Destroys the entity specified
+#### Variables:
+* .scene - The scene the object is appended too
+* .image - The surface of the object that gets drawn to the screen
+* .rect - The objects rect
+* .position - The position of the objecy
+* .enabled - Boolean, decides if the object is being rendered or not
+* .frame_function - The function thats being called every fram
+* .awake_function - The function that gets called in `Scene.Awake()`
+* .components - A list of the component classes
+* .layer - The draw layer of the object
+* .id - The objects id
+
 ## Functions
+### MultilineTextRenderer(font_object, text, color, background)
+A funtion that returns a surface with the text rendered in multiple lines, split from the newline character
