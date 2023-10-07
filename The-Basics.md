@@ -12,6 +12,8 @@ import pygame
 window = pygame.display.set_mode((1080,720))
 scene = Scene(surf = window)
 
+
+scene.Awake()
 while scene.get_running():
     scene.Update(fps_limit = 60)
     if Input.quit_event:
